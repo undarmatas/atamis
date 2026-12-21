@@ -1,0 +1,12 @@
+Road-sign images
+================
+Source: Wikimedia Commons — official Lithuanian road-sign designs
+        (files "LT road sign NNN.svg"), rendered to PNG thumbnails.
+        Numbering follows the KET (Kelių eismo taisyklės) appendix.
+
+Lithuanian road signs are defined by legal act and their standard designs are
+in the public domain. Downloaded 2026-08-25 for educational use in this app.
+
+A few signs that Lithuania does not publish as distinct files (two-way-traffic
+warning, mandatory roundabout, generic speed-limit 50/70) are drawn as inline
+SVG in data/signs.js and used as fallbacks.
